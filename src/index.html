@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#141417">
+    <title>BookReel · Pride and Prejudice</title>
+    <link rel="stylesheet" href="./styles/main.css">
+    <script defer src="./vendor/gsap.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="reader-head">
+      <span class="wordmark">BookReel</span>
+      <div class="book">
+        <h1>Pride and Prejudice</h1>
+        <p>Jane Austen</p>
+      </div>
+      <div class="controls" role="group" aria-label="Reading navigation">
+        <button id="previous" type="button" aria-label="Previous passage" aria-controls="reader" aria-disabled="true">↑</button>
+        <button id="next" type="button" aria-label="Next passage" aria-controls="reader" aria-disabled="false">↓</button>
+      </div>
+    </header>
+
+    <main id="reader" tabindex="0" aria-label="Passages" aria-describedby="reader-hint">
+      <article class="passage" aria-label="Passage 1">
+        <div>
+          <h2>Chapter I</h2>
+          <p>It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.</p>
+        </div>
+      </article>
+      <article class="passage" aria-label="Passage 2">
+        <div>
+          <h2>Chapter I</h2>
+          <p>However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters.</p>
+        </div>
+      </article>
+      <article class="passage" aria-label="Passage 3">
+        <div>
+          <h2>Chapter I</h2>
+          <p>“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”</p>
+          <p>Mr. Bennet replied that he had not.</p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="reader-foot">
+      <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+      <div class="reader-status">
+        <p id="reader-hint">Swipe, scroll, or use ↑ ↓</p>
+        <p id="position" aria-live="polite">1 of 3</p>
+      </div>
+    </footer>
+  </body>
+</html>

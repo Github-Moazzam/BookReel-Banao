@@ -30,14 +30,13 @@ Later: OCR for scanned pages, narration, Discover, cloud sync.
     ├── server.js     # local Node.js server
     └── .env.example
  
-## Setup
-Requirements: Git, Node.js 22 or newer. Android Studio is needed only for the Android phase.
- 
-    npm init -y
-    npm pkg set type=module
-    npm install gsap pdfjs-dist
-    npm install -D eslint
- 
-Run and test commands will be added as the code is written.
-See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md).
- 
+## Run the swipe reader
+
+Install Node.js 22 or newer, then run:
+
+    npm ci
+    npm start
+
+Open <http://127.0.0.1:3000> to read a sample from *Pride and Prejudice*. Move between passages with a swipe, scroll, the arrow keys, or the on-screen buttons.
+
+See the [development plan](development-plan.md) for the remaining phases.

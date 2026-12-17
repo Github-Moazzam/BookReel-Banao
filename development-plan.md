@@ -25,9 +25,9 @@ Done when: first commit is made.
 ## Phase 1: Swipe reader
     npm install gsap
  
-- [ ] `server.js` using Node's built-in http module
-- [ ] `src/index.html`, `src/app.js`, `src/styles/main.css`
-- [ ] Vertical swipe and arrow keys over sample cards
+- [x] `server.js` using Node's built-in http module
+- [x] `src/index.html`, `src/app.js`, `src/styles/main.css`
+- [x] Vertical swipe and arrow keys over sample passages
  
 Done when: you can swipe sample text on a phone-sized screen.
  
@@ -72,4 +72,3 @@ Done when: the debug APK imports and reads a book on a real phone.
 - [ ] Discover and cover lookup through the server
 - [ ] Sign-in and sync: `npm install @supabase/supabase-js`
 - [ ] Deploy to Vercel
- 
